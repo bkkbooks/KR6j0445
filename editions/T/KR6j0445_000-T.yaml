@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0445/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 文殊師利耶曼德迦呪法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1218.xml
+    old_id: T21n1218
+hash: sha256:283f69a285289c244b2c1d609c5f4940f97977bb5cec1adc447d657645b2a5ef

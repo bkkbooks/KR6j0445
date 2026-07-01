@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0445/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0445/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 文殊師利耶曼德迦呪法
+  identifiers:
+    krp: KR6j0445
+    cbeta: T21n1218
+    cbeta_old_id: T21n1218
+    authorityid: CA0003378
+    json_key: T1218
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1218.xml
+    old_id: T21n1218
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0445_000-T.yaml, hash: 'sha256:283f69a285289c244b2c1d609c5f4940f97977bb5cec1adc447d657645b2a5ef'}
+  - {seq: 1, filename: KR6j0445_001-T.yaml, hash: 'sha256:2f994ce28c5c4cf0f6fd9403ad61faa0a0eeaacf89a487b79f2bba6fea0a91c7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0445_000-T.markers.yaml, hash: 'sha256:0536082cd3df15ed90a20625b518e1efbc175b770f2178b878bdc8724f014ae1'}
+  - {seq: 1, role: markers, filename: assets/KR6j0445_001-T.markers.yaml, hash: 'sha256:019ab1f540a2df1a4162368feac035aca087c04c3fa8f41c0192a26938298f3d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0445_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5181
+  label: 文殊師利耶曼德迦呪法
+  type: juan
+  level: 1
+hash: sha256:0923d1eb80a52c5727e4536e676d357304004d48582bddaede7089997232b778

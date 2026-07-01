@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6j0445/v1
+canonical_location: https://kanripo.org/bkk/KR6j0445/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 文殊師利耶曼德迦呪法
+  identifiers:
+    alt_id:
+    - T21n1218
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1218.xml
+    old_id: T21n1218
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0445_000.yaml, hash: 'sha256:283f69a285289c244b2c1d609c5f4940f97977bb5cec1adc447d657645b2a5ef'}
+  - {seq: 1, filename: KR6j0445_001.yaml, hash: 'sha256:f6ec35dec91676f2df7afe7b11866dfd23e400e0d962afcde757c8cb7b931feb'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0445_001.markers.yaml, hash: 'sha256:748fa6c691c084c6c827858f7c91024988c95a889682a9bec4a17b5486f35a33'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0445_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5181
+  label: 文殊師利耶曼德迦呪法
+  type: juan
+  level: 1
+hash: sha256:f670f8763a1d92a881465a99fa1782339674327c19bdee98e7be48abc7a850a1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
