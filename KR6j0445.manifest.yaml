@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0445/v1
 canonical_location: https://kanripo.org/bkk/KR6j0445/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 文殊師利耶曼德迦呪法
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0445_000.yaml, hash: 'sha256:283f69a285289c244b2c1d609c5f4940f97977bb5cec1adc447d657645b2a5ef'}
-  - {seq: 1, filename: KR6j0445_001.yaml, hash: 'sha256:2f994ce28c5c4cf0f6fd9403ad61faa0a0eeaacf89a487b79f2bba6fea0a91c7'}
+  - {seq: 1, filename: KR6j0445_001.yaml, hash: 'sha256:6d68af3a12af58a4d27dbb2174bfc66c0e1a4b9b360a6436c34c6c3e1c0c378d'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0445_000.markers.yaml, hash: 'sha256:e9635bfde5e1510c1b70286b81d7c82defd0b7d0a43e4197b13776e7afcbc394'}
-  - {seq: 1, role: markers, filename: assets/KR6j0445_001.markers.yaml, hash: 'sha256:d16d47e16fd4caeee3bffa4e3ab90ab3a5ee99e52ccc857bdb8e675759564d35'}
+  - {seq: 1, role: markers, filename: assets/KR6j0445_001.markers.yaml, hash: 'sha256:275f0b32998bb41454fe50dad08cc16532f41603104451b774ef5266ae9cda27'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 文殊師利耶曼德迦呪法
   type: juan
   level: 1
-hash: sha256:8d6492efd94c132386fe3ff6eb87535a5e331f6f0d1856188ccfb64ab15e8000
+hash: sha256:1eda07baf446913222d4ca8688e4d278b0fd8f37a86748af6cf6c02d31234be5
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
